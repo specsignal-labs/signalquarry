@@ -13,7 +13,7 @@
   lease, journal, arm-token or reconcile checks to make a test pass.
 - Reason codes are append-only; register every emitted code in
   `_internal/contracts/reason_codes.py`.
-- Before committing: `uv run ruff check src tests`, `uv run ruff format --check src tests`,
+- Before committing, run all five checks: `uv run ruff check src tests`, `uv run ruff format --check src tests`,
   `uv run lint-imports`, `uv run python -m pytest`, and `python tools/leak_scan.py .`
   (CI runs it with the private rules and blocks on any finding).
 - Use Python 3.12+. On Apple Silicon, verify `platform.machine() == "arm64"`.
